@@ -1,0 +1,37 @@
+# Armstrong number in range #
+def check_armstrong_number_inrange(num1,num2):
+ for num in range(num1,num2+1):
+  temp=num 
+  count=0 
+  while temp>0:
+    rem=temp%10 
+    temp=temp//10
+    count+=1
+  temp=num 
+  sum=0 
+  while temp>0:
+    rem=temp%10 
+    sum+=rem**count
+    temp=temp//10
+  if sum==num:
+    print(num)
+inp_num1=int(input('Enter a number '))
+inp_num2=int(input('Enter a number '))
+check_armstrong_number_inrange(inp_num1,inp_num2)
+
+# prime number in range#
+def check_prime_number(num1,num2):
+  for num in range(num1,num2+1):
+    if num<=1:
+      continue
+    flag=True
+    for i in range(2,int(num**0.5)+1):
+      if num%i==0:
+        flag=False
+        break
+    if flag==True:
+        print(num)
+
+inp_num1=int(input('Enter a number'))
+inp_num2=int(input('Enter a number'))
+check_prime_number(inp_num1,inp_num2)
